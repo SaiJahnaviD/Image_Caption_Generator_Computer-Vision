@@ -1,0 +1,7 @@
+torch
+Pillow
+torchvision
+tqdm
+transformers
+Pillow
+jupyterlab
